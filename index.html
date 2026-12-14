@@ -69,7 +69,14 @@ footer{background:#0b1b2b;color:#d5dee5;padding:25px 0}
 </div></div></section>
 </main>
 <footer><div class="wrap">© <span id="year"></span> Ampofok & Sons. Quality products. Reliable service.</div></footer>
-<script src="products.js"></script>
+<div id="productGrid"></div>
+
+<h2>Your Order</h2>
+<div id="orderItems"></div>
+
+<button id="clearOrder">Clear Order</button>
+<button id="sendOrder">Send Order on WhatsApp</button>
+  <script src="products.js"></script>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const order=[];
