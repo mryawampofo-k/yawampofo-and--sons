@@ -137,14 +137,17 @@ document.getElementById('sendOrder').onclick=()=>{
 renderProducts();
 </script>
  <script>
+<script>
 function searchProducts() {
-  const input = document.getElementById("searchInput").value.toLowerCase();
-  const products = document.querySelectorAll(".product");
+  const input = document.getElementById("searchInput").value.toLowerCase().trim();
+  const products = document.querySelectorAll("article.product");
 
   products.forEach(product => {
-    const name = product.textContent.toLowerCase();
-    product.style.display = name.includes(input) ? "" : "none";
+    const name = product.querySelector("h3").textContent.toLowerCase();
+    product.style.display = name.includes(input) ? "block" : "none";
   });
+}
+</script>});
 }
  </script>   
 </body></html>
