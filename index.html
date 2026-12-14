@@ -41,6 +41,14 @@ footer{background:#0b1b2b;color:#d5dee5;padding:25px 0}
   <p>Your Trusted Home of Quality Electronics</p>
   <p>Quality Products • Affordable Prices • Reliable Service</p>
 </header>
+  <div style="text-align:center; margin:20px;">
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Search for a product..."
+    onkeyup="searchProducts()"
+    style="width:90%; padding:12px; font-size:16px;">
+  </div>
   <body> 
     <section style="text-align:center; padding:20px;">
   <h2>Welcome to Ampofok & Sons</h2>
@@ -127,4 +135,15 @@ document.getElementById('sendOrder').onclick=()=>{
 };
 renderProducts();
 </script>
+ <script>
+function searchProducts() {
+  const input = document.getElementById("searchInput").value.toLowerCase();
+  const products = document.querySelectorAll(".product");
+
+  products.forEach(product => {
+    const name = product.textContent.toLowerCase();
+    product.style.display = name.includes(input) ? "" : "none";
+  });
+}
+ </script>   
 </body></html>
