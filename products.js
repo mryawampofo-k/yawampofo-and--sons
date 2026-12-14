@@ -16,7 +16,7 @@ window.PRODUCTS = [
     name: "Tabletop Deep Freezer",
     price: 2000,
     description: "Tabletop deep freezer. Contact us to confirm brand and availability.",
-    image: "image: "deep freezer.jpg",",
+    image: "deep freezer.jpg",
     icon: "🧊"
   }
 ];
