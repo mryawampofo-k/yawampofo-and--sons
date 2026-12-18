@@ -1,154 +1,752 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Ampofok & Sons — electronics and general goods in Apollonia, Greater Accra.">
+
 <title>Ampofok & Sons | Online Shop</title>
+
 <style>
-:root{--navy:#10243a;--blue:#176b87;--gold:#e5ad43;--cream:#f6f4ef;--ink:#1c2935;--muted:#667481}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.55}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;background:#ffffffed;z-index:5;border-bottom:1px solid #e8edf0}
-.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.brand{font-weight:800;color:var(--navy);font-size:1.1rem}.brand span{color:var(--gold)}
-nav{display:flex;gap:20px;font-size:.94rem}.menu{display:none}
-.btn{display:inline-block;border:0;border-radius:7px;padding:11px 17px;background:var(--gold);font-weight:700;cursor:pointer}
-.btn.dark{background:var(--navy);color:white}.hero{background:linear-gradient(115deg,#10243af2,#176b87d9);color:white;padding:75px 0}
-.eyebrow{color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
-h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.08;max-width:700px;margin:12px 0}
-.hero p{max-width:650px;color:#e1eaf0}.actions{display:flex;gap:10px;flex-wrap:wrap}
-section{padding:60px 0}.head{max-width:680px;margin-bottom:28px}.head h2{font-size:clamp(1.8rem,4vw,2.5rem);color:var(--navy);margin:8px 0}
-.head p,.muted{color:var(--muted)}.products{background:var(--cream)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.product{background:white;border:1px solid #e4e8eb;border-radius:12px;overflow:hidden}
-.photo{height:210px;background:#eef2f3;display:grid;place-items:center;color:#72818b;font-size:3.5rem}
-.photo img{width:100%;height:100%;object-fit:contain;background:white}
-.details{padding:18px}.details h3{margin:0 0 7px;color:var(--navy)}.price{font-size:1.15rem;font-weight:800;color:var(--blue);margin:12px 0}
-.orderbox{border:1px solid #e4e8eb;border-radius:12px;padding:22px;background:white}
-.orderline{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #edf0f2}
-.orderline button{border:0;background:#f6e8e5;color:#9d2d20;border-radius:5px;padding:5px 9px}
-.contact{background:#f8fafb}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.panel{background:white;border:1px solid #e4e8eb;border-radius:12px;padding:22px}
-footer{background:#0b1b2b;color:#d5dee5;padding:25px 0}
-.note{font-size:.88rem;color:var(--muted)}
-@media(max-width:760px){nav{display:none}.menu{display:block;border:0;background:none;font-size:1.5rem}.grid{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}}
-@media(max-width:480px){.grid{grid-template-columns:1fr}.photo{height:230px}}
+:root {
+  --navy:#10243a;
+  --blue:#176b87;
+  --gold:#e5ad43;
+  --cream:#f6f4ef;
+  --ink:#1c2935;
+  --muted:#667481;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--ink);
+  line-height:1.55;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+.wrap {
+  width:min(1120px,92%);
+  margin:auto;
+}
+
+header {
+  background:#102b50;
+  color:white;
+}
+
+.top-banner {
+  text-align:center;
+  padding:25px 10px;
+}
+
+.top-banner h1 {
+  margin:0;
+  font-size:2rem;
+}
+
+.top-banner p {
+  margin:5px 0;
+}
+
+.navbar {
+  background:white;
+  color:var(--navy);
+  border-bottom:1px solid #e8edf0;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.nav {
+  min-height:70px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.brand {
+  font-weight:800;
+  font-size:1.1rem;
+}
+
+.brand span {
+  color:var(--gold);
+}
+
+nav {
+  display:flex;
+  gap:20px;
+}
+
+.menu {
+  display:none;
+  background:none;
+  border:0;
+  font-size:1.5rem;
+  cursor:pointer;
+  color:var(--navy);
+}
+
+.btn {
+  display:inline-block;
+  border:0;
+  border-radius:7px;
+  padding:11px 17px;
+  background:var(--gold);
+  font-weight:700;
+  cursor:pointer;
+}
+
+.btn.dark {
+  background:var(--navy);
+  color:white;
+}
+
+.hero {
+  background:linear-gradient(115deg,#10243af2,#176b87d9);
+  color:white;
+  padding:75px 0;
+}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+
+.hero h1 {
+  font-size:clamp(2.3rem,6vw,4rem);
+  line-height:1.08;
+  max-width:700px;
+}
+
+.hero p {
+  max-width:650px;
+  color:#e1eaf0;
+}
+
+.actions {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+section {
+  padding:60px 0;
+}
+
+.welcome {
+  text-align:center;
+  padding:30px 15px;
+}
+
+.head {
+  max-width:680px;
+  margin-bottom:28px;
+}
+
+.head h2 {
+  font-size:clamp(1.8rem,4vw,2.5rem);
+  color:var(--navy);
+  margin:8px 0;
+}
+
+.head p,.muted {
+  color:var(--muted);
+}
+
+.products {
+  background:var(--cream);
+}
+
+.search-box {
+  margin:20px 0 30px;
+}
+
+.search-box input {
+  width:100%;
+  padding:14px;
+  border:1px solid #ccd5dc;
+  border-radius:8px;
+  font-size:16px;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.product {
+  background:white;
+  border:1px solid #e4e8eb;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.photo {
+  height:210px;
+  background:#eef2f3;
+  display:grid;
+  place-items:center;
+  color:#72818b;
+  font-size:3.5rem;
+}
+
+.photo img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  background:white;
+}
+
+.details {
+  padding:18px;
+}
+
+.details h3 {
+  margin:0 0 7px;
+  color:var(--navy);
+}
+
+.price {
+  font-size:1.15rem;
+  font-weight:800;
+  color:var(--blue);
+  margin:12px 0;
+}
+
+.orderbox {
+  border:1px solid #e4e8eb;
+  border-radius:12px;
+  padding:22px;
+  background:white;
+}
+
+.orderline {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:9px 0;
+  border-bottom:1px solid #edf0f2;
+}
+
+.orderline button {
+  border:0;
+  background:#f6e8e5;
+  color:#9d2d20;
+  border-radius:5px;
+  padding:5px 9px;
+  cursor:pointer;
+}
+
+.contact {
+  background:#f8fafb;
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+
+.panel {
+  background:white;
+  border:1px solid #e4e8eb;
+  border-radius:12px;
+  padding:22px;
+}
+
+footer {
+  background:#0b1b2b;
+  color:#d5dee5;
+  padding:25px 0;
+}
+
+.note {
+  font-size:.88rem;
+  color:var(--muted);
+}
+
+@media(max-width:760px) {
+  nav {
+    display:none;
+    position:absolute;
+    top:70px;
+    left:0;
+    right:0;
+    background:white;
+    padding:20px;
+    flex-direction:column;
+  }
+
+  nav.show {
+    display:flex;
+  }
+
+  .menu {
+    display:block;
+  }
+
+  .grid {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:480px) {
+  .grid {
+    grid-template-columns:1fr;
+  }
+
+  .photo {
+    height:230px;
+  }
+}
 </style>
 </head>
-<header style="background:#102b50; color:white; text-align:center; padding:30px 10px;">
-  <h1>AMPOFOK & SONS</h1>
-  <p>Your Trusted Home of Quality Electronics</p>
-  <p>Quality Products • Affordable Prices • Reliable Service</p>
+
 <body>
-</header>
-  <div style="text-align:center; margin:20px;">
-  <input
-    type="text"
-    id="searchInput"
-    placeholder="Search for a product..."
-    onkeyup="searchProducts()"
-    style="width:90%; padding:12px; font-size:16px;">
+
+<header>
+  <div class="top-banner">
+    <h1>AMPOFOK & SONS</h1>
+    <p>Your Trusted Home of Quality Electronics</p>
+    <p>Quality Products • Affordable Prices • Reliable Service</p>
   </div>
-  <body> 
-    <section style="text-align:center; padding:20px;">
+</header>
+
+<div class="navbar">
+  <div class="wrap nav">
+
+    <a class="brand" href="#home">
+      AMPOFOK <span>&</span> SONS
+    </a>
+
+    <button class="menu"
+      aria-label="Open menu"
+      onclick="document.querySelector('nav').classList.toggle('show')">
+      ☰
+    </button>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#my-order">My Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="btn dark"
+      href="https://wa.me/233271864189"
+      target="_blank" rel="noopener">
+      WhatsApp
+    </a>
+
+  </div>
+</div>
+
+<main>
+
+<section class="welcome">
   <h2>Welcome to Ampofok & Sons</h2>
   <p>Shop quality electronics at affordable prices.</p>
   <p>Browse our products and order conveniently through WhatsApp.</p>
 </section>
-<header><div class="wrap nav">
-<a class="brand" href="#home">AMPOFOK <span>&</span> SONS</a>
-<button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
-<nav><a href="#home">Home</a><a href="#products">Shop</a><a href="#my-order">My Order</a><a href="#contact">Contact</a></nav>
-<a class="btn dark" href="https://wa.me/233271864189" target="_blank" rel="noopener">WhatsApp</a>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="wrap">
-<div class="eyebrow">Apollonia, Greater Accra</div>
-<h1>Quality you can trust. Service you can count on.</h1>
-<p>Shop electronics and general goods from Ampofok & Sons. Browse our products and send an enquiry directly to us on WhatsApp.</p>
-<div class="actions"><a class="btn" href="#products">Browse products</a><a class="btn" href="https://wa.me/233271864189" target="_blank" rel="noopener">Chat with us</a></div>
-</div></section>
-<section id="products" class="products"><div class="wrap">
-<div class="head"><div class="eyebrow">Shop with us</div><h2>Our Products</h2><p>Check the products and prices below. Contact us to confirm availability and delivery.</p></div>
-<div class="grid" id="productGrid"><p>Loading products…</p></div>
-<p class="note">Prices are shown in Ghana cedis (GH₵). Availability is confirmed by the seller.</p>
-</div></section>
-<section id="my-order"><div class="wrap">
-<div class="head"><div class="eyebrow">Your shopping list</div><h2>My Order</h2><p>Add products to your list and send your enquiry on WhatsApp.</p></div>
-<div class="orderbox"><div id="orderItems" class="muted">Your order list is empty.</div>
-<div class="actions" style="margin-top:18px"><button class="btn dark" id="sendOrder">Send order on WhatsApp</button><button class="btn" id="clearOrder">Clear order</button></div>
-<p class="note">This is an order enquiry, not an online payment or confirmed purchase. We will confirm stock, final prices and delivery with you.</p></div>
-</div></section>
-<section id="contact" class="contact"><div class="wrap">
-<div class="head"><div class="eyebrow">Get in touch</div><h2>Contact Ampofok & Sons</h2><p>We are happy to help with product enquiries.</p></div>
-<div class="contact-grid">
-<div class="panel"><h3>Contact information</h3><p><b>Phone / WhatsApp:</b><br><a href="https://wa.me/233271864189">+233 27 186 4189</a></p><p><b>Email:</b><br><a href="mailto:yawampofo@yahoo.com">yawampofo@yahoo.com</a></p><p><b>Location:</b><br>Apollonia, Greater Accra, Ghana</p></div>
-<div class="panel"><h3>Send an enquiry</h3><p>Use WhatsApp for the quickest response.</p><a class="btn dark" href="https://wa.me/233271864189?text=Hello%20Ampofok%20%26%20Sons%2C%20I%20have%20a%20product%20enquiry." target="_blank" rel="noopener">Message us on WhatsApp</a></div>
-</div></div></section>
+
+<section class="hero" id="home">
+  <div class="wrap">
+
+    <div class="eyebrow">Apollonia, Greater Accra</div>
+
+    <h1>Quality you can trust. Service you can count on.</h1>
+
+    <p>
+      Shop electronics and general goods from Ampofok & Sons.
+      Browse our products and send an enquiry directly to us on WhatsApp.
+    </p>
+
+    <div class="actions">
+      <a class="btn" href="#products">Browse products</a>
+
+      <a class="btn"
+        href="https://wa.me/233271864189"
+        target="_blank" rel="noopener">
+        Chat with us
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section id="products" class="products">
+  <div class="wrap">
+
+    <div class="head">
+      <div class="eyebrow">Shop with us</div>
+      <h2>Our Products</h2>
+      <p>
+        Check the products and prices below.
+        Contact us to confirm availability and delivery.
+      </p>
+    </div>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search for a product..."
+        oninput="searchProducts()">
+    </div>
+
+    <div class="grid" id="productGrid">
+      <p>Loading products...</p>
+    </div>
+
+    <p id="noResults" class="muted" hidden>
+      No matching products found.
+    </p>
+
+    <p class="note">
+      Prices are shown in Ghana cedis (GH₵).
+      Availability is confirmed by the seller.
+    </p>
+
+  </div>
+</section>
+
+<section id="my-order">
+  <div class="wrap">
+
+    <div class="head">
+      <div class="eyebrow">Your shopping list</div>
+      <h2>My Order</h2>
+      <p>Add products to your list and send your enquiry on WhatsApp.</p>
+    </div>
+
+    <div class="orderbox">
+
+      <div id="orderItems" class="muted">
+        Your order list is empty.
+      </div>
+
+      <div class="actions" style="margin-top:18px">
+
+        <button class="btn dark" id="sendOrder">
+          Send order on WhatsApp
+        </button>
+
+        <button class="btn" id="clearOrder">
+          Clear order
+        </button>
+
+      </div>
+
+      <p class="note">
+        This is an order enquiry, not an online payment or confirmed purchase.
+        We will confirm stock, final prices and delivery with you.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+
+    <div class="head">
+      <div class="eyebrow">Get in touch</div>
+      <h2>Contact Ampofok & Sons</h2>
+      <p>We are happy to help with product enquiries.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="panel">
+        <h3>Contact information</h3>
+
+        <p>
+          <b>Phone / WhatsApp:</b><br>
+          <a href="https://wa.me/233271864189">
+            +233 27 186 4189
+          </a>
+        </p>
+
+        <p>
+          <b>Email:</b><br>
+          <a href="mailto:yawampofo@yahoo.com">
+            yawampofo@yahoo.com
+          </a>
+        </p>
+
+        <p>
+          <b>Location:</b><br>
+          Apollonia, Greater Accra, Ghana
+        </p>
+      </div>
+
+      <div class="panel">
+        <h3>Send an enquiry</h3>
+
+        <p>Use WhatsApp for the quickest response.</p>
+
+        <a class="btn dark"
+          href="https://wa.me/233271864189?text=Hello%20Ampofok%20%26%20Sons%2C%20I%20have%20a%20product%20enquiry."
+          target="_blank" rel="noopener">
+          Message us on WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 </main>
-<footer><div class="wrap">© <span id="year"></span> Ampofok & Sons. Quality products. Reliable service.</div></footer>
-<div id="productGrid"></div>
 
-<h2>Your Order</h2>
-<div id="orderItems"></div>
+<footer>
+  <div class="wrap">
+    © <span id="year"></span> Ampofok & Sons. Quality products. Reliable service.
+  </div>
+</footer>
 
-<button id="clearOrder">Clear Order</button>
-<button id="sendOrder">Send Order on WhatsApp</button>
-  <script src="products.js"></script>
+<script src="products.js"></script>
+
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-const order=[];
-const grid=document.getElementById('productGrid');
-const money=n=>'GH₵'+Number(n).toLocaleString('en-GH');
-function renderProducts(){
-  if(!Array.isArray(window.PRODUCTS)){grid.textContent='Products could not be loaded. Please check products.js.';return;}
-  grid.innerHTML='';
-  window.PRODUCTS.forEach((p,i)=>{
-    const article=document.createElement('article');article.className='product';
-    const photo=document.createElement('div');photo.className='photo';
-    if(p.image){const img=document.createElement('img');img.src=p.image;img.alt=p.name;img.onerror=()=>{photo.textContent='🛍️'};photo.appendChild(img);}
-    else photo.textContent=p.icon||'🛍️';
-    const details=document.createElement('div');details.className='details';
-    const h=document.createElement('h3');h.textContent=p.name;
-    const desc=document.createElement('p');desc.className='muted';desc.textContent=p.description||'Contact us for details.';
-    const price=document.createElement('div');price.className='price';price.textContent=money(p.price);
-    const button=document.createElement('button');button.className='btn dark';button.textContent='Add to my order';
-    button.addEventListener('click',()=>{order.push({name:p.name,price:p.price});renderOrder();document.getElementById('my-order').scrollIntoView({behavior:'smooth'});});
-    details.append(h,desc,price,button);article.append(photo,details);grid.appendChild(article);
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+const order = [];
+
+const grid = document.getElementById('productGrid');
+
+const money = n =>
+  'GH₵' + Number(n).toLocaleString('en-GH');
+
+
+function renderProducts() {
+
+  if (!Array.isArray(window.PRODUCTS)) {
+    grid.textContent =
+      'Products could not be loaded. Please check products.js.';
+    return;
+  }
+
+  grid.innerHTML = '';
+
+  window.PRODUCTS.forEach(p => {
+
+    const article = document.createElement('article');
+    article.className = 'product';
+
+    const photo = document.createElement('div');
+    photo.className = 'photo';
+
+    if (p.image) {
+
+      const img = document.createElement('img');
+
+      img.src = p.image;
+      img.alt = p.name;
+
+      img.onerror = () => {
+        photo.textContent = '🛍️';
+      };
+
+      photo.appendChild(img);
+
+    } else {
+
+      photo.textContent = p.icon || '🛍️';
+
+    }
+
+    const details = document.createElement('div');
+    details.className = 'details';
+
+    const h = document.createElement('h3');
+    h.textContent = p.name;
+
+    const desc = document.createElement('p');
+    desc.className = 'muted';
+    desc.textContent =
+      p.description || 'Contact us for details.';
+
+    const price = document.createElement('div');
+    price.className = 'price';
+    price.textContent = money(p.price);
+
+    const button = document.createElement('button');
+    button.className = 'btn dark';
+    button.textContent = 'Add to my order';
+
+    button.addEventListener('click', () => {
+
+      order.push({
+        name: p.name,
+        price: p.price
+      });
+
+      renderOrder();
+
+      document.getElementById('my-order')
+        .scrollIntoView({behavior:'smooth'});
+
+    });
+
+    details.append(h, desc, price, button);
+
+    article.append(photo, details);
+
+    grid.appendChild(article);
+
   });
-}
-function renderOrder(){
- const box=document.getElementById('orderItems');box.innerHTML='';
- if(!order.length){box.textContent='Your order list is empty.';box.className='muted';return;}
- box.className='';
- order.forEach((item,i)=>{const line=document.createElement('div');line.className='orderline';
- const label=document.createElement('span');label.textContent=item.name+' — '+money(item.price);
- const remove=document.createElement('button');remove.textContent='Remove';remove.onclick=()=>{order.splice(i,1);renderOrder();};
- line.append(label,remove);box.appendChild(line);});
-}
-document.getElementById('clearOrder').onclick=()=>{order.length=0;renderOrder();};
-document.getElementById('sendOrder').onclick=()=>{
- if(!order.length){alert('Please add a product first.');return;}
- const lines=order.map(x=>'- '+x.name+' ('+money(x.price)+')').join('\\n');
- const msg='Hello Ampofok & Sons. I would like to enquire about:\\n'+lines+'\\nPlease confirm availability, delivery and payment options. Thank you.';
- window.open('https://wa.me/233271864189?text='+encodeURIComponent(msg),'_blank','noopener');
-};
-renderProducts();
 
-<script>
+  searchProducts();
+
+}
+
+
 function searchProducts() {
-  const input = document.getElementById("searchInput").value.toLowerCase().trim();
-  const products = document.querySelectorAll("#productGrid article.product");
+
+  const input = document.getElementById('searchInput')
+    .value.toLowerCase().trim();
+
+  const products = grid.querySelectorAll('article.product');
+
+  let visible = 0;
 
   products.forEach(product => {
-    const name = product.querySelector("h3").textContent.toLowerCase();
-    product.style.display = name.includes(input) ? "" : "none";
+
+    const name = product.querySelector('h3')
+      .textContent.toLowerCase();
+
+    const description = product.querySelector('.muted')
+      .textContent.toLowerCase();
+
+    const matches =
+      name.includes(input) || description.includes(input);
+
+    product.style.display = matches ? '' : 'none';
+
+    if (matches) {
+      visible++;
+    }
+
   });
+
+  document.getElementById('noResults').hidden =
+    visible !== 0;
+
 }
+
+
+function renderOrder() {
+
+  const box = document.getElementById('orderItems');
+
+  box.innerHTML = '';
+
+  if (!order.length) {
+
+    box.textContent = 'Your order list is empty.';
+    box.className = 'muted';
+
+    return;
+  }
+
+  box.className = '';
+
+  order.forEach((item, i) => {
+
+    const line = document.createElement('div');
+    line.className = 'orderline';
+
+    const label = document.createElement('span');
+
+    label.textContent =
+      item.name + ' — ' + money(item.price);
+
+    const remove = document.createElement('button');
+
+    remove.textContent = 'Remove';
+
+    remove.onclick = () => {
+
+      order.splice(i, 1);
+
+      renderOrder();
+
+    };
+
+    line.append(label, remove);
+
+    box.appendChild(line);
+
+  });
+
+}
+
+
+document.getElementById('clearOrder').onclick = () => {
+
+  order.length = 0;
+
+  renderOrder();
+
+};
+
+
+document.getElementById('sendOrder').onclick = () => {
+
+  if (!order.length) {
+
+    alert('Please add a product first.');
+
+    return;
+
+  }
+
+  const lines = order.map(x =>
+    '- ' + x.name + ' (' + money(x.price) + ')'
+  ).join('\n');
+
+  const msg =
+    'Hello Ampofok & Sons. I would like to enquire about:\n' +
+    lines +
+    '\nPlease confirm availability, delivery and payment options. Thank you.';
+
+  window.open(
+    'https://wa.me/233271864189?text=' +
+    encodeURIComponent(msg),
+    '_blank'
+  );
+
+};
+
+
+renderProducts();
+
 </script>
 
-</script>});
-}
- </script>   
-</body></html>
+</body>
+</html>
